@@ -1,0 +1,15 @@
+**[Dino Market](Home)**
+
+- [Install with AI](Install-with-AI)
+- [Manual Setup](Manual-Setup)
+- [Shop Requirements](Shop-Requirements)
+- [Build and Upload](Build-and-Upload)
+- [Go Live](Go-Live)
+- [Customize](Customize)
+- [Troubleshooting](Troubleshooting)
+
+---
+
+- [Live shop](https://dino.selldone.shop)
+- [Repository](https://github.com/selldone-custom-layouts/official-dino)
+- [All custom Layouts](https://github.com/selldone-custom-layouts)
